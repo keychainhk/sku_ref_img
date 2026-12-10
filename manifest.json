@@ -1,19 +1,19 @@
 {
-  "name": "Citybus 798 ETA",
-  "short_name": "798 ETA",
-  "start_url": "./798.html",
+  "name": "Keychain Hong Kong &amp; MetroGoods Product Catalog",
+  "short_name": "香港匙扣",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#F7DE07",
-  "theme_color": "#F7DE07",
+  "background_color": "#414042",
+  "theme_color": "#FFDE17",
   "icons": [
     {
-      "src": "798eta-192.png",
+      "src": "kchk-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "798eta-512.png",
+      "src": "kchk-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
